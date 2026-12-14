@@ -1,48 +1,40 @@
-//criando um game rpg
+//RPG: As Ruínas de Eldoria desenvolvendo para teste
 #include <stdio.h>
-#include <stdbool.h>
+#include <stdlib.h>
 
-//funcoes para organizar a logica do game
-
-void boas_vindas(char name[15])
+void menu_principal()
 {
-    printf("\tBoas vindas %s ao mundo de Dourados - Ms\n", name);
+    printf("1. Iniciar jogo\n");
+    printf("2. Carregar jogo\n");
+    printf("3. Créditos\n");
+    printf("4. Sair\n");
 }
-
-void abrir_menu()
-{
-    printf("\tMENU:\n");
-    printf("Selecione uma opção:\n");
-    printf("1 - Iniciar jogo\n");
-    printf("2 - Abrir Menu\n");
-    printf("3 - Créditos\n");
-    printf("4 - Sair do jogo\n");
-}
-
 
 int main(void)
 {
-    char name_player[15];
     int opcao;
+    char name_player[15];
+    int hit_points, atack, defense, potion;
 
-    //printf("Nome do player: ");
-    //fflush(stdout);
-    //scanf("%s", name_player);
-    
-    //boas_vindas(name_player);
-    
-    //implementando ideia
-    do
+    do 
     {
-        printf("Selecionar opção: ");
+        printf("MENU PRINCIPAL\n");
+        menu_principal();
+        printf("Selecionar opcao: ");
         fflush(stdout);
         scanf("%d", &opcao);
 
-        switch (opcao)
+        if (opcao == 1)
         {
-            case 1:
-                boas_vindas(name_player);
-                break;
+            printf("Vamos começar nossa aventura então por favor informe:\n");
+            priontf("Qual o nome do personagem: ");
+            fflush(stdout);
+            scanf("%s", name_player);
+
+            printf("Quantos pontos de vida o jogador terá: ");
+            fflush(stdout);
+            scanf("%d", )
+
         }
 
     } while (opcao != 4);
